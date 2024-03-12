@@ -23,7 +23,7 @@ This explain some things for anyone wanting to make a plugins or addon for this 
 The doc is written in [[https://org-mode.org][Org-mode]], a markup language, the files are plain text and can thereofore be read on any text editor (notepad, vscode and such), they best way to read it is either via [[https://www.gnu.org/software/emacs/][Emacs]] (or any text editor with an org-mode extension), or via Github, as Github render the files as if they were standard Markdown.
 
 * README (Overhaul)
-** TODO : Rework this so that it is present in Overhaul mod
+TODO : Rework this so that it is present in Overhaul mod
 
 This overhaul is, as it's name implies, an overhaul of the Militia, but where it differs from other such mods, is the depth of changes.
 
