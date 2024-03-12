@@ -1,4 +1,0 @@
-#+title: Home
-#+author: TRNEEDANAME
-
-This is the wiki for my Militia Overhaul
