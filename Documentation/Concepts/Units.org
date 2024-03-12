@@ -1,0 +1,54 @@
+#+title: Units
+#+author: TRNEEDANAME
+
+* Units
+
+*Keep in mind that the units created change based on the =AI & Units= mod you have, refer to it for more information*
+
+/This only conver the *base game* AI and units mod/
+
+** Light
+
+*** Spotter
+These units get intel on enemy position and attack from their flank.
+
+*** Commando
+    These units flank units and go close and personnal.
+
+*** CQC
+These units use shotguns and other such weapons to get close to the enemy.
+
+** Medium
+
+*** Rifleman
+These are the most prominent units in the militia, their role is staight forward, they shoot at the enemy
+
+*** Grenadier
+These units use explosives such as grenade launcher to desorient large group of enemies.
+
+*** Hunter
+    These units carry exotic weapons and can cause mayhem in enemy rank
+    *Available only if Alien Hunter is installed*
+
+** Heavy
+
+*** MEC
+    These units are the robotic front for the Militia, they use micro missiles to destroy cover and provide support.
+    *Available only if Shen's Last Gift DLC is installed*
+
+*** Rocketer
+     These unit use a rocket launcher to destroy cover and disable large group of enemies
+
+*** LMG
+These units use light machine guns to suppress enemy troops.
+
+** Special
+
+*** Healer
+These units carry medkits and other support tools to aid their allies.
+
+*** Hacker
+These units use a GREMLIN and other tools to hack and disrupt enemy robotics units.
+
+*** Marksman
+These unit support their allies by picking off high value targets from afar.

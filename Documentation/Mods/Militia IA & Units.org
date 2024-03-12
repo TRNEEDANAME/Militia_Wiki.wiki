@@ -1,0 +1,6 @@
+#+title: Militia IA
+#+author: TRNEEDANAME
+
+* Militia IA
+
+  This group of mods create both the units and the AI

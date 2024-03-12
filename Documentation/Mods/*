@@ -1,0 +1,14 @@
+#+title: Militia Gear
+#+author: TRNEEDANAME
+#+link: [[file:~/Documents/github/Militia_Gear/Militia_Gear/Documentation/Concepts/Addons.org][Changes]] 
+
+* Militia Gear
+
+This mod create the weapons used by my Militia Overhaul mod. This mod is highly configurable, as anything can be disabled or changed.
+
+** How does it works
+
+This mod is split into multiple modules : *Major* and *Minor*.
+
+*** Major
+These modules are 
