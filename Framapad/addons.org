@@ -1,0 +1,109 @@
+#+begin_example
+      Addons
+#+end_example
+
+** Missions
+:PROPERTIES:
+:CUSTOM_ID: missions
+:END:
+*** LW2 style "resistance breakout"
+:PROPERTIES:
+:CUSTOM_ID: lw2-style-resistance-breakout
+:END:
+- Has a 100% chances of getting a militia classes, 33% of getting an
+  hero unit
+
+*** Spark Covert Ops
+:PROPERTIES:
+:CUSTOM_ID: spark-covert-ops
+:END:
+- Add a spark / MEC to a random haven (or SHIV, maybe even a proxian
+  (?))
+
+** Classes Addon
+:PROPERTIES:
+:CUSTOM_ID: classes-addon
+:END:
+*** Proficiency
+:PROPERTIES:
+:CUSTOM_ID: proficiency
+:END:
+- Addon that make the faction's militia use classes based on that.
+
+*** LW2 Classes
+:PROPERTIES:
+:CUSTOM_ID: lw2-classes
+:END:
+- Addon that make the faction's militia use classes based on that.
+
+*** Other popular classes mod
+:PROPERTIES:
+:CUSTOM_ID: other-popular-classes-mod
+:END:
+- Addon that make the faction's militia use classes based on that.
+
+*** Custom classes
+:PROPERTIES:
+:CUSTOM_ID: custom-classes
+:END:
+- use array to create custom hero unit using any classes
+
+*** Others
+:PROPERTIES:
+:CUSTOM_ID: others
+:END:
+- UI for resistance loadouts, Char pool support
+- promotion for soldiers in Militia, will add 4-5 rookie Militia to help
+  for promotion
+
+* Overhaul
+:PROPERTIES:
+:CUSTOM_ID: overhaul
+:END:
+1. Pick Classes / IA mod (CIA)
+
+It contains : class, AI and Encounter list
+
+Will have :
+
+1. Vanilla (will have modded unit (shield guy) but stay Vanilla as close
+   as possible)
+
+2. Proficiency (doesn't use PCP level progression (for a later mod that
+   add UI) but use PCP perk / classes ideas)
+
+3. LW2 (Will contain LW2 perk / classes idea)
+
+** TEMPLATE MOD
+:PROPERTIES:
+:CUSTOM_ID: template-mod
+:END:
+Create a "template" mod that has all of these things set up blank so
+that users can create their own custom Overhaul
+
+Ability to :
+
+1. Create custom classes (assign it to units)
+
+2. Create custom units
+
+3. Create custom hero / campaign soldiers
+
+4. Create AI (guide how to do)
+
+5. Create encounter list if custom units
+
+** UI EXPANSION
+:PROPERTIES:
+:CUSTOM_ID: ui-expansion
+:END:
+Create a mod that add a way for the units / classes to level up by
+themselves (Commander choose ability like for own soldiers)
+
+This will need to add 4-5 rookie soldiers as +meatshield+ Militia to
+help
+
+WHAT THE OVERHAUL WILL DO THEN ??
+
+Create the framework (array to create units, flags for Factions
+soldiers, SitRep, breaktrough...)

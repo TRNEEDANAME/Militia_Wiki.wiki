@@ -6,7 +6,6 @@
 ** Wiki
 This wiki is the main place for finding documentation for my Militia Overhaul mod as well as the mods making it possible, such as [[https://github.com/TRNEEDANAME/Militia_Gear][Militia Gear]] and other, it also contain the original pages that started the mod (more as archive than anything else)
 
-
 ** Lore
 
 Original link : [[https://mypads2.framapad.org/mypads/?/mypads/group/militia-overhaul-x798s98z/view][Framapad]]

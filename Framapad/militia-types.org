@@ -1,0 +1,359 @@
+- Militia Stats ## Unit types
+
+*** Non-Factions
+:PROPERTIES:
+:CUSTOM_ID: non-factions
+:END:
+more information in "Basis of the mod"
+
+- SHIV (SHIV minigun).
+
+- MEC (MEC gun + micro missiles).
+
+*** Factions
+:PROPERTIES:
+:CUSTOM_ID: factions
+:END:
+**** Templar militia
+:PROPERTIES:
+:CUSTOM_ID: templar-militia
+:END:
+- Crusader
+
+- Psi Ops
+
+- Liquidator
+
+**** Skirmisher militia
+:PROPERTIES:
+:CUSTOM_ID: skirmisher-militia
+:END:
+- Tactician
+
+- Grenadier
+
+- Specialist
+
+**** Reaper militia
+:PROPERTIES:
+:CUSTOM_ID: reaper-militia
+:END:
+- Scout
+
+- Marksman
+
+- Killer
+
+** Stats
+:PROPERTIES:
+:CUSTOM_ID: stats
+:END:
+*** Standard militia
+:PROPERTIES:
+:CUSTOM_ID: standard-militia
+:END:
+**** Riflemen
+:PROPERTIES:
+:CUSTOM_ID: riflemen
+:END:
+Health = 4
+
+Defense = 15
+
+Dodge = 10
+
+Aim = 65
+
+Armor = 0
+
+Mobility = 14
+
+**** Rocket
+:PROPERTIES:
+:CUSTOM_ID: rocket
+:END:
+Health = 6
+
+Defense = 10
+
+Dodge = 5
+
+Aim = 50 (if using scatter mod, has 70)
+
+Armor = 1
+
+Mobility = 13
+
+**** Tank
+:PROPERTIES:
+:CUSTOM_ID: tank
+:END:
+Health = 8
+
+Defense = 35
+
+Dodge = 0
+
+Aim = 30
+
+Armor = 2
+
+Mobility = 12
+
+**** CQC
+:PROPERTIES:
+:CUSTOM_ID: cqc
+:END:
+Health = 6
+
+Defense = 10
+
+Dodge = 10
+
+Aim = 60
+
+Armor = 0
+
+Mobility = 15
+
+**** Sniper
+:PROPERTIES:
+:CUSTOM_ID: sniper
+:END:
+Health = 3
+
+Defense = 5
+
+Dodge = 20
+
+Aim = 80
+
+Armor = 0
+
+Mobility = 14
+
+**** LMG
+:PROPERTIES:
+:CUSTOM_ID: lmg
+:END:
+Health = 7
+
+Defense = 10
+
+Dodge = 5
+
+Aim = 60
+
+Armor = 0
+
+Mobility = 13
+
+**** Healer
+:PROPERTIES:
+:CUSTOM_ID: healer
+:END:
+Health = 4
+
+Defense = 10
+
+Dodge = 20
+
+Aim = 50
+
+Armor = 0
+
+Mobility = 15
+
+**** SHIV
+:PROPERTIES:
+:CUSTOM_ID: shiv
+:END:
+Health = 12
+
+Defense = 0
+
+Dodge = 0
+
+Aim = 40
+
+Armor = 3
+
+Mobility = 14
+
+**** MEC
+:PROPERTIES:
+:CUSTOM_ID: mec
+:END:
+Health = 10
+
+Defense = 10
+
+Dodge = 0
+
+Aim = 50
+
+Armor = 2
+
+Mobility = 14
+
+*** Factions
+:PROPERTIES:
+:CUSTOM_ID: factions-1
+:END:
+*** Templars
+:PROPERTIES:
+:CUSTOM_ID: templars
+:END:
+**** Crusader
+:PROPERTIES:
+:CUSTOM_ID: crusader
+:END:
+Health = 6
+
+Defense = 15
+
+Dodge = 10
+
+Aim = 60
+
+Armor = 0
+
+Mobility = 15
+
+**** Psi Ops
+:PROPERTIES:
+:CUSTOM_ID: psi-ops
+:END:
+Health = 5
+
+Defense = 10
+
+Dodge = 0
+
+Aim = 50
+
+Armor = 1
+
+Mobility = 14
+
+Psi Offense : 70
+
+**** Liquidator
+:PROPERTIES:
+:CUSTOM_ID: liquidator
+:END:
+Health = 8
+
+Defense = 15
+
+Dodge = 0
+
+Aim = 50
+
+Armor = 0
+
+Mobility = 14
+
+*** Skirmishers
+:PROPERTIES:
+:CUSTOM_ID: skirmishers
+:END:
+**** Tactician
+:PROPERTIES:
+:CUSTOM_ID: tactician
+:END:
+Health = 6
+
+Defense = 15
+
+Dodge = 15
+
+Aim = 70
+
+Armor = 1
+
+Mobility = 14
+
+**** Grenadier
+:PROPERTIES:
+:CUSTOM_ID: grenadier
+:END:
+Health = 7
+
+Defense = 5
+
+Dodge = 0
+
+Aim = 80
+
+Armor = 2
+
+Mobility = 13
+
+**** Specialist
+:PROPERTIES:
+:CUSTOM_ID: specialist
+:END:
+Health = 5
+
+Defense = 5
+
+Dodge = 15
+
+Aim = 60
+
+Armor = 1
+
+Mobility = 14
+
+*** Reapers
+:PROPERTIES:
+:CUSTOM_ID: reapers
+:END:
+**** Scout
+:PROPERTIES:
+:CUSTOM_ID: scout
+:END:
+Health = 5
+
+Defense = 10
+
+Dodge = 30
+
+Aim = 45
+
+Armor = 0
+
+Mobility = 16
+
+**** Marksman
+:PROPERTIES:
+:CUSTOM_ID: marksman
+:END:
+Health = 2
+
+Defense = 0
+
+Dodge = 0
+
+Aim = 80
+
+Armor = 0
+
+Mobility = 13
+
+**** Killer
+:PROPERTIES:
+:CUSTOM_ID: killer
+:END:
+Health = 6
+
+Defense = 10
+
+Dodge =0
+
+Aim = 70
+
+Armor = 0
+
+Mobility = 12
