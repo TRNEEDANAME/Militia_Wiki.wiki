@@ -1,6 +1,4 @@
-#+begin_example
-   * Breakthroughs and Techs progression
-#+end_example
+* Breakthroughs and Techs progression
 
 For more information, refer to "Design philosophies" doc.
 

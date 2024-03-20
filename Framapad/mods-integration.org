@@ -1,11 +1,9 @@
-Mod's integration
+* Mod's integration
 
-+Clarification : Militia Overhaul requires all the other Militia mods to
-form a cohesive and balanced experience. Do not attempt to play this mod
-without all of the requirements. => will be on the Steam page+.
+** Clarification
++Militia Overhaul requires all the other Militia mods to form a cohesive and balanced experience. Do not attempt to play this mod without all of the requirements. => will be on the Steam page.+
 
-Changed this to a LW2 style, eg. Mods are integrated with some tweaks
-and are therefore incompatible.
+Changed this to a LW2 style, eg. Mods are integrated with some tweaks and are therefore incompatible.
 
 ** Own mods
 :PROPERTIES:
@@ -46,10 +44,7 @@ The Militia will get new Breakthroughs :
 
 - Health spray (2 tier)
 
-- The great commandy one's headset Can take control of a militia unit
-  (send it to it), cooldown of 2 (global), can only take one / soldier,
-  cost like 100 supplies and 1 elerium core Max of 2 control, boost
-  unit's stat (aim)
+- The great commandy one's headset Can take control of a militia unit (send it to it), cooldown of 2 (global), can only take one / soldier, cost like 100 supplies and 1 elerium core Max of 2 control, boost unit's stat (aim).
 
 - If using Iridar's underbarrel laucher mod, has a tech that give tier 1
   laucher to some units
@@ -58,6 +53,8 @@ The Militia will get new Breakthroughs :
   it adds a poison resistance aura + give 2 medkits
 
 - Psi Blades's Arc Wave upgrade : Add Arc Wave to militia Psi Blades
+
+- Flare : send militia units
 
 *** Militia Changes
 :PROPERTIES:
@@ -85,23 +82,8 @@ This will be integrated (removing the tier system)
 
 - LWOTC : hard incompatibility, LWOTC changes too much things
 
-- FOXCOM : hard incompatibility, Iridar has plan for Heaven managment
-  that are actually good
+- FOXCOM : hard incompatibility, Iridar has plan for Heaven managment that are actually good
 
-- Other Militia Overhaul mods : soft (I think, need testing)
-  incompatibility, the mod loaded first will do the changes first. BUT,
-  as this mod changes the heaven themselves, the other Militia might not
-  spawn.
+- Other Militia Overhaul mods : soft (I think, need testing) incompatibility, the mod loaded first will do the changes first. BUT, as this mod changes the heaven themselves, the other Militia might not spawn.
 
 - Average modlist enjoyer : none to be expected
-
-** Other mods
-:PROPERTIES:
-:CUSTOM_ID: other-mods-1
-:END:
-*** Proficiency class
-:PROPERTIES:
-:CUSTOM_ID: proficiency-class
-:END:
-- Addon that make the faction's militia use classes based on that. Maybe
-  makes it for standard militia as well (maybe)

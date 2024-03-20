@@ -1,4 +1,4 @@
-- Basis of the mod
+* Basis of the mod
 
 **** How the mod will work for the user
 :PROPERTIES:
@@ -51,38 +51,31 @@ which classes's idea they want
 :CUSTOM_ID: progression
 :END:
 - Unit do not get stat buff (no more M1-M2-M3 and so on), they get that
-  with armours/weapons upgrades and with GTS / Breakthrough. (and
-  abilities in Addons)
+  with armours/weapons upgrades and with GTS / Breakthrough. (and abilities in Addons)
 
 *** Abilities
 :PROPERTIES:
 :CUSTOM_ID: abilities
 :END:
-- The units gain hunker down and some will gain stuff like Suppression
-  via the GTS.
+- The units gain hunker down and some will gain stuff like Suppression via the GTS.
 
-- For the Factions, it will be a GTS perk (1/rank / factions / unit
-  types). For more info, refer to "Factions soldiers".
+- For the Factions, it will be a GTS perk (1/rank / factions / unit types). For more info, refer to "Factions soldiers".
 
-- The standard militia will also be able to benefit from Armours
-  upgrades, as blueprints will be buyable for some unit types (spider /
-  wraith armours as well as the EXO suit / WAR suit).
+- The standard militia will also be able to benefit from Armours upgrades, as blueprints will be buyable for some unit types (spider / wraith armours as well as the EXO suit / WAR suit).
 
-- An addon might change that in the future, making it so that they rank
-  up like soldiers.
+- An addon might change that in the future, making it so that they rank up like soldiers.
 
 *** How
 :PROPERTIES:
 :CUSTOM_ID: how
 :END:
-- Theoretical tech (aka, give blueprints): require modular weapons +
-  resistance comms tech (give you the ability to send the blueprints to
-  the resistance (will cost a lot).
+- Theoretical tech (aka, give blueprints): require modular weapons + resistance comms tech (give you the ability to send the blueprints to the resistance (will cost a lot).
+
+*The 5 tier is now optional in an addon*
 
 - Use 5 weapons tier (6 if using my Broke mod) (from 5TWO)).
 
-- Use 3 armours tier (4 if using my Broke mod) (maybe light/heavy armor
-  as well (wraith + exo and stuff)).
+- Use 3 armours tier (4 if using my Broke mod) (maybe light/heavy armor as well (wraith + exo and stuff)).
 
 ** Unit stat
 :PROPERTIES:

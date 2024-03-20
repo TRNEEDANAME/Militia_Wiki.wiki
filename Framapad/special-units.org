@@ -1,4 +1,4 @@
-- Special units
+* Special units
 
 Geist, Betos and Volk can die, for the 2 times they get to 0HP, they
 enter a form of stasis "hero's resolve" that make them unvulnerable for

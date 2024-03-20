@@ -1,4 +1,4 @@
-- GTS Perks
+* GTS Perks
 
 This will work in tandem with the other classes. See "Addons" for more
 details
@@ -23,7 +23,7 @@ They will cost 50 supplies / rank (rank requierments as well)
 :END:
 - Templar's meditation I : the templar's militia get *Volt*
 
-- Templar's meditation II : the templar's militia get *Aftershock *
+- Templar's meditation II : the templar's militia get *Aftershock*
 
 *** Skirmishers
 :PROPERTIES:
@@ -31,9 +31,9 @@ They will cost 50 supplies / rank (rank requierments as well)
 :END:
 - Skirmisher's training I : skirmisher's militia get *marauder*
 
-- Skirmisher's training II : skirmisher's militia get *Zero In *
+- Skirmisher's training II : skirmisher's militia get *Zero In*
 
-** Non-militia
+** Standard units
 :PROPERTIES:
 :CUSTOM_ID: non-militia
 :END:
@@ -45,8 +45,7 @@ These will cost 25 / rank
 :END:
 - Cannon training I : Gain *Suppression*
 
-- Cannon training II : Gain a weaker *Holo Targeting* OR *Area
-  Suppression *(see if LW2 perks is required)
+- Cannon training II : Gain a weaker *Holo Targeting* OR *Area Suppression* (see if LW2 perks is required)
 
 - Cannon training III : Gain *Rupture* OR *Hail of Bullets*
 
@@ -76,17 +75,16 @@ These will cost 25 / rank
 :END:
 - Rocketer training I : Gain *Shredder Rocket*
 
-- Rocketer training II : Gain a new rocket from
-  [[https://steamcommunity.com/workshop/filedetails/discussion/1775963384/1644295067085313606/]]
+- Rocketer training II : Gain a new rocket from [[https://steamcommunity.com/workshop/filedetails/discussion/1775963384/1644295067085313606/][Rocket launcher mod]]
 
 - Rocketer training III : Gain *Rocketeer*
 
-*** MEC / SHIV
+*** MEC / SHIV (or SPARK)
 :PROPERTIES:
 :CUSTOM_ID: mec-shiv
 :END:
-- training I : Gain
+- training I : Gain *Adaptive aim* or *intimidate* (weaker intimidate)
 
-- training II : Gain
+- training II : Gain *Channeling field* or *Bombard*
 
-- training III : Gain
+- training III : Gain *Hunter Protocol* or *Nova*
