@@ -4,14 +4,12 @@
 * Main page
 
 ** Wiki
-This wiki is the main place for finding documentation for my Militia Overhaul mod as well as the mods making it possible, such as [[https://github.com/TRNEEDANAME/Militia_Gear][Militia Gear]] and other, it also contain the original pages that started the mod (more as archive than anything else)
+This wiki is the main place for finding documentation for my Militia Overhaul mod as well as the mods making it possible, such as [[https://github.com/TRNEEDANAME/Militia_Gear][Militia Gear]] and other, it also contain the original pages that started the mod (more as an archive than anything else).
 
-** Lore
-
-Original link : [[https://mypads2.framapad.org/mypads/?/mypads/group/militia-overhaul-x798s98z/view][Framapad]]
+** Debut
 
 The mod started in early 2022 as an idea, but started to be written in April 2023, the 9th to be precise.
-It started on [[https://framapad.org/abc/en/][Framapad]] with Endlesspie49, and has been in the work ever since. The mod has evolved a lot since it's first inception, but the idea stay the same.
+It started on [[https://framapad.org/abc/en/][Framapad]] with the help of Endlesspie49, and has been in the work ever since. The mod has evolved quite a lot since it's first inception, but the idea stayed the same, a Militia overhaul that give the player more choice.
 
 ** Readme (documentation)
 
@@ -19,33 +17,41 @@ This file explain how the documentation works and how to read it.
 
 *** How it works
 
-There are currently 3 folders, each one explain a different part of the overhaul.
+There are currently 3 folders, each one explain a different part of the overhaul, some are /must read/, other are for mod-makers.
 
 **** Concepts
-This explain the underlying concepts that the mods uses or crate.
+This explain the underlying concepts that the mods uses or create (such as the classes and weaponry).
 
 **** Mods
 This explain what the mods do and how they works.
 
 **** Modders
-This explain some things for anyone wanting to make a plugins or addon for this overhaul.
+This explain some things for anyone wanting to make a plugins or addon for this overhaul (Steam workshop page, functions created by the Overhaul to help with it...).
 
 *** How to read it
 
-The doc is written in [[https://org-mode.org][Org-mode]], a markup language, the files are plain text and can thereofore be read on any text editor (notepad, vscode and such), they best way to read it is either via [[https://www.gnu.org/software/emacs/][Emacs]] (or any text editor with an org-mode extension), or via Github, as Github render the files as if they were standard Markdown.
+The docs are written in [[https://org-mode.org][Org-mode]], a markup language, the files are in plain text and can thereofore be read on any text editor (notepad, vscode and such), the best way to read it is either via [[https://www.gnu.org/software/emacs/][Emacs]] (or any text editor with an org-mode extension), or via Github, as Github render the files as if they were standard Markdown.
 
 
 ** README (Overhaul)
-TODO : Rework this so that it is present in Overhaul mod
 
-This overhaul is, as it's name implies, an overhaul of the Militia, but where it differs from other such mods, is the depth of changes.
+*** Goal of the overhaul
 
-Whereas other mods only added some units and changed some stats, this one is much more.
+The overhaul's goal is to make the militia an *active choice* for the player, the changes made are extensive, but made in such as way as to be compatible with almost every mods, or easily made so.
 
-- The militia is no longer constraint to a single unit, every unit is as varied as Xcom's forces.
+The standard mods give the militia more option while staying vanilla like in units, weaponry and tactics while the use of addons can bridge almost any mods to work with the overhaul.
+
+*** What it is
+
+This overhaul is, as it's name implies, an overhaul of the Militia, however, where it differs from other such mods, is in the depth of changes.
+
+Whereas other mods only added some units and changed some stats, this one is much more complex.
+
+- The militia is no longer constraint to a single unit, every unit is as varied as Xcom's forces (with hero units and other, they can hold their own, but not win the mission for you).
 - The Factions can be attacked, and as such, it's up to ou to help them defend their havens.
 - Xcom isn't the only one to have legends, Havens too have their own. These units are poweful, but they aren't guaranteed to appear.
-- The militia can also land you a hand in a mission where you are having trouble.
+
+- The militia can also land you a hand in a mission where you are having trouble in a mission.
 
 **** Every units is now unique
 
@@ -53,10 +59,5 @@ Each of them now belong in a category, defining both it's role, as well as it's 
 
 [[file:Mods/Militia IA & Units.org][Units mod]]
 [[file:Concepts/Units.org][Units concept]]
-
-**** Accesories
-
-[[file:Mods/Militia Accesories.org][Accesories]]
-
 
 If you find that this documentation is lacking in any way (or you would like to translate it, please open a pull request in the git repositorie)
