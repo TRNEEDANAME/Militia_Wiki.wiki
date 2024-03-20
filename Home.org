@@ -8,7 +8,7 @@ This wiki is the main place for finding documentation for my Militia Overhaul mo
 
 ** Debut
 
-The mod started in early 2022 as an idea, but started to be written in April 2023, the 9th to be precise.
+The mod started in early 2022 as an idea for  militia with actual options, but started to be written in April 2023, the 9th to be precise.
 It started on [[https://framapad.org/abc/en/][Framapad]] with the help of Endlesspie49, and has been in the work ever since. The mod has evolved quite a lot since it's first inception, but the idea stayed the same, a Militia overhaul that give the player more choice.
 
 ** Readme (documentation)
@@ -60,4 +60,11 @@ Each of them now belong in a category, defining both it's role, as well as it's 
 [[file:Mods/Militia IA & Units.org][Units mod]]
 [[file:Concepts/Units.org][Units concept]]
 
-If you find that this documentation is lacking in any way (or you would like to translate it, please open a pull request in the git repositorie)
+*** Translation : wiki
+- French : by TRNEEDANAME
+- English : by EndlessPie49 (original Framapad documentation) and TRNEEDANAME (original Framapad documentation and Wiki)
+
+*** Credits
+- EndlessPie49 for the original idea.
+
+If you find that this documentation is lacking in any way or you would like to translate it, please open a [[github:TRNEEDANAME/Militia_Wiki/pulls][pull request]] in the git repositorie.
