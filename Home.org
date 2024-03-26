@@ -30,7 +30,7 @@ This explain some things for anyone wanting to make a plugins or addon for this 
 
 *** How to read it
 
-The docs are written in [[https://org-mode.org][Org-mode]], a markup language, the files are in plain text and can thereofore be read on any text editor (notepad, vscode and such), the best way to read it is either via [[https://www.gnu.org/software/emacs/][Emacs]] (or any text editor with an org-mode extension), or via Github, as Github render the files as if they were standard Markdown.
+The docs are written in [[https://org-mode.org][Org-mode]], a markup language, the files are in plain text and can thereofore be read on any text editor (notepad, vscode and such), the best way to read it is either via [[https://www.gnu.org/software/emacs/][Emacs]] (or any text editor with an org-mode extension), or via Github, as Github render the files as if they were standard [[https://daringfireball.net/projects/markdown/][Markdown]].
 
 
 ** README (Overhaul)
