@@ -15,8 +15,8 @@ This sidebar is used to separate the files in their respective categories.
 - [[CreateNewAddons_Example]]
 
 * FramaPad
-- [[addons.org]]
-- [[breakthroughs-and-techs.org]]
+- [[addons]]
+- [[breakthroughs-and-techs]]
 - [[design-philosophies.org]]
 - [[gts-perks.org]]
 - [[militia-overhaul.org]]
