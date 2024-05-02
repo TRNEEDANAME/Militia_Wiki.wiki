@@ -1,4 +1,3 @@
-#+title: Militia Accesories
 #+author: TRNEEDANAME
 
 * Militia Accesories

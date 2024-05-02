@@ -1,4 +1,3 @@
-#+title: Design_Philo
 #+author: TRNEEDANAME
 #+filetags: :Concept:
 

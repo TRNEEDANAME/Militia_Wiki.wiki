@@ -1,5 +1,4 @@
-#+title: Militia AI
-#+author: TRNEEDANAME
+#+#+author: TRNEEDANAME
 
 * Militia AI
 

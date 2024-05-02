@@ -1,4 +1,3 @@
-#+title: Militia Gear
 #+author: TRNEEDANAME
 #+link: [[file:~/Documents/github/Militia_Gear/Militia_Gear/Documentation/Concepts/Addons.org][Changes]]
 
