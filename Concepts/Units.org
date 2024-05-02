@@ -1,6 +1,6 @@
 #+author: TRNEEDANAME
 
-* Units
+* Militia Units
 
 *Keep in mind that the units created change based on the =AI & Units= mod you have, refer to it for more information*
 

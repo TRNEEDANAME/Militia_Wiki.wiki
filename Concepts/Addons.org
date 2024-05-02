@@ -1,4 +1,3 @@
-#+title: Addons
 #+author: TRNEEDANAME
 #+link: [[file:~/Documents/github/Militia_Gear/Militia_Gear/Documentation/Mods/Militia Gear.org][Militia Gear's mod page]]
 
