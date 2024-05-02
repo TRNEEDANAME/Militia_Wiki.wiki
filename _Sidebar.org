@@ -1,5 +1,3 @@
-This sidebar is used to separate the files in their respective categories.
-
 * Concepts
 - [[Addons]]
 - [[Changes]]
