@@ -15,4 +15,14 @@ This sidebar is used to separate the files in their respective categories.
 - [[CreateNewAddons_Example]]
 
 * FramaPad
+- [[addons.org]]
+- [[breakthroughs-and-techs.org]]
+- [[design-philosophies.org]]
+- [[gts-perks.org]]
+- [[militia-overhaul.org]]
+- [[militia-types.org]]
+- [[mods-integration.org]]
+- [[special-units.org]]
+- [[stat-and-stuff.org]]
+- [[unique-weapons.org]]
 
