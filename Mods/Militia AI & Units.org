@@ -1,7 +1,7 @@
-#+title: Militia IA
+#+title: Militia AI
 #+author: TRNEEDANAME
 
-* Militia IA
+* Militia AI
 
   This group of mods create both the units and the AI.
 This mod type is where the magic happens, as it's here that the main logic is created.

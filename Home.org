@@ -8,8 +8,8 @@ This wiki is the main place for finding documentation for my Militia Overhaul mo
 
 ** Debut
 
-The mod started in early 2022 as an idea for  militia with actual options, but started to be written in April 2023, the 9th to be precise.
-It started on [[https://framapad.org/abc/en/][Framapad]] with the help of Endlesspie49, and has been in the work ever since. The mod has evolved quite a lot since it's first inception, but the idea stayed the same, a Militia overhaul that give the player more choice.
+The mod started in early 2022 as an idea for the militia, but started to be written in April 2023, the 9th to be precise.
+It started on [[https://framapad.org/abc/en/][Framapad]] with the help of Endlesspie49, and has been in the work ever since. The mod has evolved quite a lot since it's first inception, but the idea stayed the same, a Militia overhaul that give the player more choice, that can be easily adapted to every modpack.
 
 ** Readme (documentation)
 
@@ -17,7 +17,7 @@ This file explain how the documentation works and how to read it.
 
 *** How it works
 
-There are currently 3 folders, each one explain a different part of the overhaul, some are /must read/, other are for mod-makers.
+There are currently 4 folders, each one explain a different part of the overhaul, some are /must read/, other are for mod-makers.
 
 **** Concepts
 This explain the underlying concepts that the mods uses or create (such as the classes and weaponry).
@@ -27,6 +27,9 @@ This explain what the mods do and how they works.
 
 **** Modders
 This explain some things for anyone wanting to make a plugins or addon for this overhaul (Steam workshop page, functions created by the Overhaul to help with it...).
+
+**** FramaPad
+This is only here as a reference, as the original files might be deleted by FramaPad.
 
 *** How to read it
 
@@ -45,13 +48,12 @@ The standard mods give the militia more option while staying vanilla like in uni
 
 This overhaul is, as it's name implies, an overhaul of the Militia, however, where it differs from other such mods, is in the depth of changes.
 
-Whereas other mods only added some units and changed some stats, this one is much more complex.
+Whereas other mods only added some units and changed some stats and AI, this one is much more complex.
 
-- The militia is no longer constraint to a single unit, every unit is as varied as Xcom's forces (with hero units and other, they can hold their own, but not win the mission for you).
-- The Factions can be attacked, and as such, it's up to ou to help them defend their havens.
-- Xcom isn't the only one to have legends, Havens too have their own. These units are poweful, but they aren't guaranteed to appear.
-
-- The militia can also land you a hand in a mission where you are having trouble in a mission.
++ The militia is no longer constraint to a single unit, every unit is as varied as Xcom's forces (with hero units and other, they can hold their own, but not win the mission for you).
++ The Factions can be attacked, and as such, it's up to ou to help them defend their havens.
++ Xcom isn't the only one to have legends, Havens too have their own. These units are poweful, but they aren't guaranteed to appear.
++ The militia can also land you a hand in a mission where you are having trouble in a mission.
 
 **** Every units is now unique
 
@@ -60,6 +62,8 @@ Each of them now belong in a category, defining both it's role, as well as it's 
 [[file:Mods/Militia IA & Units.org][Units mod]]
 [[file:Concepts/Units.org][Units concept]]
 
+*The Militia Overhaul was originally going to be multiple mods, but it is easier to include them in the main Militia Overhaul (Militia Accesories and Militia Changes), the only exception is Militia Gear which is the basis of the weaponry used.*
+
 *** Translation : wiki
 - French : by TRNEEDANAME
 - English : by EndlessPie49 (original Framapad documentation) and TRNEEDANAME (original Framapad documentation and Wiki)
@@ -67,4 +71,4 @@ Each of them now belong in a category, defining both it's role, as well as it's 
 *** Credits
 - EndlessPie49 for the original idea.
 
-If you find that this documentation is lacking in any way or you would like to translate it, please open a [[github:TRNEEDANAME/Militia_Wiki/pulls][pull request]] in the git repositorie.
+If you find that this documentation is lacking in any way or you would like to translate it, please open a [[github:TRNEEDANAME/Militia_Wiki/pulls][pull request]] in the git repository, you only need to translate the 3 folders, excluding FramaPad.
