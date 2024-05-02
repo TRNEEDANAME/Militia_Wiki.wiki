@@ -1,0 +1,13 @@
+This sidebar is used to separate the files in their respective categories.
+
+* Concepts
+This explain the underlying concepts that the mods uses or create (such as the classes and weaponry).
+
+* Mods
+This explain what the mods do and how they works.
+
+* Modders
+This explain some things for anyone wanting to make a plugins or addon for this overhaul (Steam workshop page, functions created by the Overhaul to help with it...).
+
+* FramaPad
+This is only here as a reference, as the original files might be deleted by FramaPad.
