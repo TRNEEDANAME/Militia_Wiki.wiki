@@ -8,7 +8,7 @@ This wiki is the main place for finding documentation for my Militia Overhaul mo
 ** Debut
 
 The mod started in early 2022 as an idea for the militia, but started to be written in April 2023, the 9th to be precise.
-It started on [[https://framapad.org/abc/en/][Framapad]] with the help of Endlesspie49, and has been in the work ever since. The mod has evolved quite a lot since it's first inception, but the idea stayed the same, a Militia overhaul that give the player more choice, that can be easily adapted to every modpack.
+It started on [[https://framapad.org/abc/en/][Framapad]] with the help of Endlesspie49, and has been in the work ever since. The mod has evolved a lot since it's first inception, but the idea stayed the same, a Militia overhaul that give the player more choice, that can be easily adapted to every modpack.
 
 ** Readme (documentation)
 
@@ -32,7 +32,7 @@ This is only here as a reference, as the original files might be deleted by Fram
 
 *** How to read it
 
-The docs are written in [[https://org-mode.org][Org-mode]], a markup language, the files are in plain text and can thereofore be read on any text editor (notepad, vscode and such), the best way to read it is either via [[https://www.gnu.org/software/emacs/][Emacs]] (or any text editor with an org-mode extension), or via Github, as Github render the files as if they were standard [[https://daringfireball.net/projects/markdown/][Markdown]].
+The docs are written in [[https://org-mode.org][Org-mode]], a markup language, the files are in plain text and can therefore be read on any text editor (notepad, vscode and such), the best way to read it is either via [[https://www.gnu.org/software/emacs/][Emacs]] (or any text editor with an org-mode extension), or via Github, as Github render the files as if they were standard [[https://daringfireball.net/projects/markdown/][Markdown]].
 
 
 ** README (Overhaul)
@@ -51,17 +51,17 @@ Whereas other mods only added some units and changed some stats and AI, this one
 
 + The militia is no longer constraint to a single unit, every unit is as varied as Xcom's forces (with hero units and other, they can hold their own, but not win the mission for you).
 + The Factions can be attacked, and as such, it's up to ou to help them defend their havens.
-+ Xcom isn't the only one to have legends, Havens too have their own. These units are poweful, but they aren't guaranteed to appear.
++ Xcom isn't the only one to have legends, Havens too have their own. These units are powerful, but they aren't guaranteed to appear.
 + The militia can also land you a hand in a mission where you are having trouble in a mission.
 
 **** Every units is now unique
 
 Each of them now belong in a category, defining both it's role, as well as it's gear and AI.
 
-[[file:Mods/Militia IA & Units.org][Units mod]]
+[[file:Mods/Militia AI & Units.org][AI & Units]]
 [[file:Concepts/Units.org][Units concept]]
 
-*The Militia Overhaul was originally going to be multiple mods, but it is easier to include them in the main Militia Overhaul (Militia Accesories and Militia Changes), the only exception is Militia Gear which is the basis of the weaponry used.*
+*The Militia Overhaul was originally going to be multiple mods, but it is easier to include them in the main Militia Overhaul (Militia Accessories and Militia Changes), the only exception is Militia Gear which is the basis of the weaponry used.*
 
 *** Translation : wiki
 - French : by TRNEEDANAME
