@@ -1,3 +1,8 @@
 The concepts that this overhaul is based on.
 
 *They are instrumental is knowing the logic behind the changes made*
+
+The concepts are :
+- User choice : allow the user to have more control over the Militia
+- modularity : allow the user to mix and match different part of the overhaul
+- extendability : allow the user to easily create addons for other militia mods

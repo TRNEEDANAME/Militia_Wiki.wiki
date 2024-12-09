@@ -14,16 +14,16 @@
     This mods collection is separated into multiple categories :
     + Gear : This mod create the weapons used by the militia
       - It has addons for compatibility with other mods.
-      - More information [[Militia Gear.org][Militia Gear.org]]
+      - More information [[Militia Gear][Militia Gear.org]]
 
     + Accesories : This mod create some accesories for the militia
-      - More information can be found here [[Militia Accesories.org][Militia Accesories.org]]
+      - More information can be found here [[Militia Accesories][Militia Accesories.org]]
 
     + Artifical Intelligence : This group of mods make the militia work
-      - Detailled explanation can be found in [[Militia AI & Units.org][Militia IA & Units.org]]
+      - Detailled explanation can be found in [[Militia AI & Units][Militia IA & Units.org]]
 
 *** Units and other Changes
-    *This is a brief resume, for more information, please refer to [[Units.org][Units.org]] and [[Changes.org][Changes.org]]*
+    *This is a brief resume, for more information, please refer to [[Units][Units.org]] and [[Changes.org][Changes.org]]*
 
     The new militia units now more closely ressemble the Xcom soldiers, in term of weaponry and abilities, albeit weaker.
     There are now, depending on the AI you choose, between 4 and 40 classes, these are divided into groups :
