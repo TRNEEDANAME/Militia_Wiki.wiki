@@ -5,7 +5,7 @@
 - [[Design_Philo]]
 - [[Units]]
 
-** Mods
+** [[Mods]]
 - [[Militia Accesories]]
 - [[Militia Gear]]
 - [[Militia AI & Units]]
