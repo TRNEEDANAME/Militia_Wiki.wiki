@@ -1,18 +1,19 @@
-* [[concepts][Concepts]]
+* [HOME]]
+** [[concepts][Concepts]]
 - [[Addons]]
 - [[Changes]]
 - [[Design_Philo]]
 - [[Units]]
 
-* Mods
+** Mods
 - [[Militia Accesories]]
 - [[Militia Gear]]
 - [[Militia AI & Units]]
 
-* Modders
+** Modders
 - [[CreateNewAddons_Example]]
 
-* FramaPad
+** FramaPad
 - [[addons]]
 - [[breakthroughs-and-techs]]
 - [[design-philosophies]]
