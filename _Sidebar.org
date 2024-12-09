@@ -1,4 +1,4 @@
-* [[Concepts]]
+* [[concepts]]
 - [[Addons]]
 - [[Changes]]
 - [[Design_Philo]]
