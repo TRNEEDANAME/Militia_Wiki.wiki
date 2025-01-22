@@ -33,7 +33,7 @@
 
 ***** Hero units
       These units can have standard or exotic classes, they are more powerful than standard units, as such, there can be only one per haven, they also carry custom weaponry
-        - Such exotic classes can include =Bounty Hunter=, =Stormrider=, =Keeper= and others, support can be added in the appropriate config (refer to [[file:~/Documents/github/Militia_Gear/Militia_Gear/Documentation/Mods/Militia IA & Units.org][AI / Units.org]])
+        - Such exotic classes can include =Bounty Hunter=, =Stormrider=, =Keeper= and others, support can be added in the appropriate config (refer to [[Militia IA & Units.org][AI / Units.org]])
 
 ***** Campaign units
       These units can only appear once per campaign, by default they include the three factions leaders, more information in [[Factions.org][Factions.org]]
@@ -65,7 +65,7 @@ These includes marksman, healer and other such units, they are mostly in the bac
     *This mod does almost nothing on his own*, it's only function is creating weapons / Armours / Grenades, the only part that is seen by the player is the armour. This mod also make said armours upgrade via the proper upgrade.
 
 *** Mod supported by this mod
-    [[file:Addons.org][More info in Addons.org]]
+    [[Addons.org][More info in Addons.org]]
 
 **** How to have more mod support
      Send a comment in the "Mod Compatibility" discussions and I will create an addon
