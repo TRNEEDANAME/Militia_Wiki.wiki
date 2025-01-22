@@ -58,8 +58,8 @@ Whereas other mods only added some units and changed some stats and AI, this one
 
 Each of them now belong in a category, defining both it's role, as well as it's gear and AI.
 
-[[file:Mods/Militia AI & Units.org][AI & Units]]
-[[file:Concepts/Units.org][Units concept]]
+[[file:Militia AI & Units.org][AI & Units]]
+[[file:Units.org][Units concept]]
 
 *The Militia Overhaul was originally going to be multiple mods, but it is easier to include them in the main Militia Overhaul (Militia Accessories and Militia Changes), the only exception is Militia Gear which is the basis of the weaponry used.*
 
