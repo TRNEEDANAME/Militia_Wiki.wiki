@@ -47,10 +47,10 @@ The standard mods give the militia more option while staying vanilla like in uni
 
 This overhaul is, as it's name implies, an overhaul of the Militia, however, where it differs from other such mods, is in the depth of changes.
 
-Whereas other mods only added some units and changed some stats and AI, this one is much more complex.
+Whereas other mods only added some units, changed some stats and AI, this one is much more complex.
 
 + The militia is no longer constraint to a single unit, every unit is as varied as Xcom's forces (with hero units and other, they can hold their own, but not win the mission for you).
-+ The Factions can be attacked, and as such, it's up to ou to help them defend their havens.
++ The Factions can be attacked, and as such, it's up to you to help them defend their havens.
 + Xcom isn't the only one to have legends, Havens too have their own. These units are powerful, but they aren't guaranteed to appear.
 + The militia can also land you a hand in a mission where you are having trouble in a mission.
 
