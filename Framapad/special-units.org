@@ -51,8 +51,7 @@ will to 50%
 :PROPERTIES:
 :CUSTOM_ID: lmg
 :END:
-- LMG spe unit : low accuracy, can shoot 3-4 times / turn (Cannon,
-  grenade)
+- LMG spe unit : low accuracy, can shoot 3-4 times / turn (Cannon, grenade)
 
 *** CQC
 :PROPERTIES:
@@ -78,8 +77,7 @@ will to 50%
 :PROPERTIES:
 :CUSTOM_ID: mec-shiv
 :END:
-- Julian : high survivability (10 or so Julian MEC (use Delerict mec
-  skin))
+- Julian : high survivability (10 or so Julian MEC (use Delerict mec skin))
 
 ** Hero units & campain units
 :PROPERTIES:
@@ -112,8 +110,7 @@ for the AI / classes array)
 Those are only composed of 3 units (or more) :
 
 Vok, Geist and Betos. They are different because there would be only 1
-of them. If you loose them, you loose the faction (look how Rising Tides
-: The Program does it)
+of them. If you loose them, you loose the faction (look how Rising Tides: The Program does it)
 
 This would work like :
 
