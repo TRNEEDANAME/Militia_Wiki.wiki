@@ -5,10 +5,10 @@
 - [[Design_Philo]]
 - [[Units]]
 
-** Mods
+** [[Mods]]
 - [[Militia Accesories]]
-- [[Militia Gear]]
-- [[Militia AI & Units]]
+- [[file:Militia-Gear.org][Militia Gear]]
+- [[file:Militia-AI-&-Units.org][Militia AI & Units]]
 
 ** Modders
 - [[CreateNewAddons_Example]]
