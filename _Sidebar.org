@@ -8,7 +8,7 @@
 ** [[Mods]]
 - [[Militia Accesories]]
 - [[Militia Gear]]
-- [[file:Militia-AI-&-Units.org][Militia AI & Units]]
+- [[file:Militia IA & Units.org][Militia AI & units]]
 
 ** Modders
 - [[CreateNewAddons_Example]]
