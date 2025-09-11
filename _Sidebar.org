@@ -7,20 +7,20 @@
 
 ** [[Mods]]
 - [[Militia Accesories]]
-- [[file:Militia-Gear.org][Militia Gear]]
+- [[Militia Gear]]
 - [[file:Militia-AI-&-Units.org][Militia AI & Units]]
 
 ** Modders
 - [[CreateNewAddons_Example]]
 
 ** FramaPad
-- [[addons]]
-- [[breakthroughs-and-techs]]
-- [[design-philosophies]]
-- [[gts-perks]]
-- [[militia-overhaul]]
-- [[militia-types]]
-- [[mods-integration]]
-- [[special-units]]
-- [[stat-and-stuff]]
-- [[unique-weapons]]
+- [[frama-addons]]
+- [[frama-breakthroughs-and-techs]]
+- [[frama-design-philosophies]]
+- [[frama-gts-perks]]
+- [[frama-militia-overhaul]]
+- [[frama-militia-types]]
+- [[frama-mods-integration]]
+- [[frama-special-units]]
+- [[frama-stat-and-stuff]]
+- [[frama-unique-weapons]]
