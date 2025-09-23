@@ -1,0 +1,67 @@
+static function X2CharacterTemplate CreateTemplate_Cyberus()
+{
+	local X2CharacterTemplate CharTemplate;
+	local LootReference Loot;
+
+	`CREATE_X2CHARACTER_TEMPLATE(CharTemplate, 'Cyberus');
+	CharTemplate.CharacterGroupName = 'Cyberus';
+	CharTemplate.DefaultLoadout='Cyberus_Loadout';
+	CharTemplate.BehaviorClass=class'XGAIBehavior';
+	CharTemplate.strPawnArchetypes.AddItem("GameUnit_Cyberus.ARC_GameUnit_Cyberus");
+	Loot.ForceLevel=0;
+	Loot.LootTableName='Cyberus_BaseLoot';
+	CharTemplate.Loot.LootReferences.AddItem(Loot);
+
+	CharTemplate.strMatineePackages.AddItem("CIN_Cyberus");
+
+	CharTemplate.UnitSize = 1;
+	// Traversal Rules
+	CharTemplate.bCanUse_eTraversal_Normal = true;
+	CharTemplate.bCanUse_eTraversal_ClimbOver = true;
+	CharTemplate.bCanUse_eTraversal_ClimbOnto = true;
+	CharTemplate.bCanUse_eTraversal_ClimbLadder = true;
+	CharTemplate.bCanUse_eTraversal_DropDown = true;
+	CharTemplate.bCanUse_eTraversal_Grapple = false;
+	CharTemplate.bCanUse_eTraversal_Landing = true;
+	CharTemplate.bCanUse_eTraversal_BreakWindow = true;
+	CharTemplate.bCanUse_eTraversal_KickDoor = true;
+	CharTemplate.bCanUse_eTraversal_JumpUp = false;
+	CharTemplate.bCanUse_eTraversal_WallClimb = false;
+	CharTemplate.bCanUse_eTraversal_BreakWall = false;
+	CharTemplate.bAppearanceDefinesPawn = false;
+	CharTemplate.bCanTakeCover = true;
+
+	CharTemplate.bIsAlien = true;
+	CharTemplate.bIsHumanoid = true;
+	CharTemplate.bIsAdvent = false;
+	CharTemplate.bIsCivilian = false;
+	CharTemplate.bIsPsionic = true;
+	CharTemplate.bIsRobotic = false;
+	CharTemplate.bIsSoldier = false;
+	CharTemplate.bWeakAgainstTechLikeRobot = true;
+
+	CharTemplate.bCanBeTerrorist = false;
+	CharTemplate.bCanBeCriticallyWounded = false;
+	CharTemplate.bIsAfraidOfFire = true;
+
+	CharTemplate.bAllowSpawnFromATT = false;
+
+	CharTemplate.Abilities.AddItem('Teleport');
+//  CharTemplate.Abilities.AddItem('Malfunction');
+	CharTemplate.Abilities.AddItem('PsiBombStage1');
+	CharTemplate.Abilities.AddItem('TriggerSuperpositionDamageListener');
+//	CharTemplate.Abilities.AddItem('StunnedDeath');
+	CharTemplate.Abilities.AddItem('Superposition');
+//	CharTemplate.Abilities.AddItem('TechVulnerability');
+	CharTemplate.Abilities.AddItem('CodexImmunities');
+	CharTemplate.Abilities.AddItem('DarkEventAbility_Barrier');
+
+	CharTemplate.SpawnRequirements.RequiredTech.AddItem('TechName');
+
+	CharTemplate.strHackIconImage = "UILibrary_Common.TargetIcons.Hack_codex_icon";
+	CharTemplate.strTargetIconImage = class'UIUtilities_Image'.const.TargetIcon_Alien;
+
+	CharTemplate.ReactionFireDeathAnim = 'HL_DeathDefaultA'; //This has the anim notify for hiding the character mesh.
+
+	return CharTemplate;
+}
