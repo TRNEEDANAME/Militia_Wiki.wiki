@@ -1,9 +1,0 @@
-* Mods
-
-This page will document each mods needed for the overhaul, and every addons that are made for it
-
-** Mods needed
-
-- [[https://steamcommunity.com/workshop/filedetails/?id=1134256495][Highlander]]
-
-  For the full experience I recommend using all of my Militia mod, some have different version for different setups

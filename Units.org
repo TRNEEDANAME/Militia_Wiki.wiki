@@ -10,7 +10,6 @@ The stats can vary by : units, gear, creation, breakthrough.
 For the stats of the resistance as well as their gear, refer to [[file:Militia IA & Units.org][Militia Gear and Stats]]
 They can also get positive or negative abilities, please refer to [[file:Abilities.org][Abilities]]
 
-
 ** Light
 
 *** Spotter

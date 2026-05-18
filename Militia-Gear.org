@@ -1,5 +1,4 @@
 #+author: TRNEEDANAME
-#+link: [[file:Concepts/Changes.org][Changes]]
 
 * Militia Gear
 
@@ -23,7 +22,7 @@ There can only be *one* of these Major modules at a time.
 On the Workshop pages of the modules (mine are titled as such : =[WOTC] Militia Gear : Major - <ModName>=), you will find the =Tags= associated with the modules.
 These exists to indicate which part of the mod (or overhaul at large, this tag system is not limited to the Gear mod and addons) is modified.
 And as such, only one *Major* modules of every tag can be active at a time.
-- More information can be found here : [[file:Concepts/Addons.org][Addons]].
+- More information can be found here : [[file:Addons.org][Addons]]
 
 *** Minor
 These modules add new weapons, items and such, there can be multiples of those active at a time.

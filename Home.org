@@ -4,7 +4,7 @@
 
 ** Wiki
 
-This wiki is the main place for finding documentation for my Militia Overhaul mod as well as the mods making it possible, such as [[https://github.com/TRNEEDANAME/Militia_Gear][Militia Gear]] and other, it also contain the original pages that started the mod (more as an archive than anything else).
+This wiki is the main place for finding documentation for my Militia Overhaul mod as well as the mods making it possible, such as [[https://github.com/TRNEEDANAME/Militia_Gear][Militia Gear]] and others, it also contain the original pages that started the mod (more as an archive than anything else).
 
 ** Debut
 
@@ -35,7 +35,6 @@ This is only here as a reference, as the original files might be deleted by Fram
 *** How to read it
 
 The docs are written in [[https://org-mode.org][Org-mode]], a markup language, the files are in plain text and can therefore be read on any text editor (notepad, vscode and such), the best way to read it is either via [[https://www.gnu.org/software/emacs/][Emacs]] (or any text editor with an org-mode extension), or via Github, as Github render the files as if they were standard [[https://daringfireball.net/projects/markdown/][Markdown]].
-
 
 ** README (Overhaul)
 

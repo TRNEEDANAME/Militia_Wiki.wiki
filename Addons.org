@@ -24,7 +24,7 @@ Such tags includes : =TIER=, =ABILITIES=, this list is non-exhaustive and can ch
 There can be multiples of them active at a time, these do not interfere with each other.
 These add new weapon type, unit, behaviour and such.
 
-** Major : TIER : 5 tier weapons
+** 5 tier weapons : Major -- TIER
 
 *** Mods needed
 
@@ -44,10 +44,7 @@ The first file ~XComMilitiaGearLaserCoilWeapons.ini~, set up the statistics used
 
 The second file ~XcomMilitiaGearLaserCoilGlobal.ini~, allow for the customisation of the addon's behaviour, such as which mod's should be loaded (see below for more information), and other global toggles.
 
-If you use 5TWO, please put ~Use5TWOMod~ to true, if you use LWOTC, put ~UseLWOTCMod~ to true.
-If you use ModJam *AND* 5TWO (and I assume LWOTC), then put ~UseModJam5TWO~ to true, this will allow this addon to use the ModJam's version of 5TWO.
-
-** Major : TIER : Stukov's weapon tier overhaul
+** Stukov's weapon tier overhaul : Major -- TIER
 
 The first file ~XComMilitiaGearStukovTierWeapons.ini~, set up the statistics used by the weapons, such as aim, abilities, damage...
 
@@ -56,7 +53,7 @@ Check Stukov's mod to see if this file is needed.
 
 The second file ~XcomMilitiaGearStukovTierGlobal.ini~, allow for the customisation of the addon's behaviour.
 
-** Minor ? Major ? -- A Better Barracks ---- : *Major* : TIER - ABILITIES - WEAPONS
+** A Better Barracks : Major -- ABILITIES - WEAPONS
 [[https://steamcommunity.com/sharedfiles/filedetails/?id=1537675645][A Better Barracks: TLE]]
 
 The first file ~XComMilitiaGearABBWeapons.ini~, set up the statistics used by the weapons, such as aim, abilities, damage...
@@ -66,7 +63,7 @@ Check ABA if this file is needed
 The second file ~XcomMilitiaGearABAGlobal.ini~, allow for the customisation of the addon's behaviour.
 #+END_COMMENT
 
-** Weapon And Item Overhaul : *Major* : ABILITIES - WEAPONS
+** Weapon And Item Overhaul : Major -- WEAPONS
 [[https://steamcommunity.com/sharedfiles/filedetails/?id=2091410349][Weapon and Item Overhaul]]
 
 The first file ~XComMilitiaGearWIOWeapons.ini~, set up the statistics used by the weapons, such as aim, abilities, damage...
@@ -76,33 +73,33 @@ Check WIO if this file is needed
 The second file ~XcomMilitiaGearWIOGlobal.ini~, allow for the customisation of the addon's behaviour.
 #+END_COMMENT
 
-** Minor : Beam Grenade Launcher
+** Beam Grenade Launcher : Minor
 [[https://steamcommunity.com/sharedfiles/filedetails/?id=1181681128][Beam Grenade Launcher]]
 
 The first file ~XComMilitiaGearBeamLauncherWeapons.ini~, set up the statistics used by the weapon, such as aim, abilities, damage...
 
-** Major : GRENADES : Tier III Grenades
+** Tier III Grenades : Major -- GRENADES
 [[https://steamcommunity.com/sharedfiles/filedetails/?id=1125206042][Tier III Grenades]]
 
 The first file ~XComMilitiaGearTier3Grenades.ini~, set up the statistics used by the tier 3 grenades, such as damage, sound and such...
 
 The second file ~XcomMilitiaGearTier3GrenadesGlobal.ini~, allow for the customisation of the addon's behaviour (such as creating tier 3 claymore and such).
 
-** Major : GRENADES : Superior Explosives
+** Superior Explosives : Major -- GRENADES
 [[https://steamcommunity.com/sharedfiles/filedetails/?id=2286909473][Superior Explosives]]
 
 The first file ~XComMilitiaGearTier3Grenades.ini~, set up the statistics used by the tier 3 grenades, such as damage, sound and such...
 
 The second file ~XcomMilitiaGearTier3GrenadesGlobal.ini~, allow for the customisation of the addon's behaviour (such as creating tier 3 claymore and such).
 
-** Minor : Frost Munitions
+** Frost Munitions : Minor
 [[https://steamcommunity.com/sharedfiles/filedetails/?id=2262682879][Frost Minutions]]
 
 The first file ~XComMilitiaGearFrostMunitions.ini~, set up the statistics used by the munitions added by the mod, such as damage and other statistics...
 
 The second file ~XcomMilitiaGearFrostMunitionsGlobal.ini~, allow for the customisation of the addon's behaviour (such as creating tier 3 frost bomb (if using [[Superior Explosives : *Major* : GRENADES][Superior Explosives]])).
 
-** Major : ARMOUR [WOTC] Iridar's Armor Overhaul
+** [WOTC] Iridar's Armor Overhaul : Major -- ARMOUR
 [[https://steamcommunity.com/sharedfiles/filedetails/?id=2268770257][WOTC Iridar's Armor Overhaul]]
 
 The first file ~XcomMilitiaGearIriArmorOverhaul.ini~ set up the statistics used by the amours changed by the mod, such as HP and ablative HP.
@@ -113,14 +110,13 @@ The second file ~XcomMilitiaGearIriArmorOverhaulGlobal.ini~ set up the boolean u
 *** Grenade Scatter
 [[https://steamcommunity.com/sharedfiles/filedetails/?id=2025928724][Grenade Scatter]]
 
-This mod is compatible, as the grenades created in both Militia Gear main and the Grenades addons use the standard throw grenade ability and have the grenade category.
+This mod is compatible, as the grenades created in both Militia Gear main and the Grenades addons use the standard throw grenade ability and have the grenade category (note that the AI won't take that into account).
 
 *** Tier III grenades & Superior Explosives
 
 Both mods do similar things, but there are differences
 
 Namely, Superior Explosives has
-
 #+BEGIN_QUOTE
 - New yellow chevron icon for tier 3 grenades to be more consistent with TLE
 - Added tier 2 & tier 3 versions of Proximity Mine and Flashbang Grenade
