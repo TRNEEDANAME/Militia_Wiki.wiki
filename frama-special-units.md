@@ -1,4 +1,4 @@
-* Special units
+# Special units
 
 Geist, Betos and Volk can die, for the 2 times they get to 0HP, they
 enter a form of stasis "hero's resolve" that make them unvulnerable for
@@ -8,14 +8,8 @@ If one of the "Militia hero" dies in combat, you get a custom gun from
 the unit, but it will have a "guilty ability" that lower the soldier's
 will to 50%
 
-** Factions
-:PROPERTIES:
-:CUSTOM_ID: factions
-:END:
-*** Reapers
-:PROPERTIES:
-:CUSTOM_ID: reapers
-:END:
+## Factions
+### Reapers
 - Reaper hunter : powerful single damage (custom vektor + auto pistol)
   (maybe Bounty hunter by Iridar (addon))
 
@@ -23,70 +17,40 @@ will to 50%
 
 - Volk : most powerful reaper
 
-*** Templars
-:PROPERTIES:
-:CUSTOM_ID: templars
-:END:
+### Templars
 - Templar warlock : powerful psi capabilities (pistol + psi amp)
 
 - Templar blade master : powerful blade master (psi blades)
 
 - Geist : Most powerful templar
 
-*** Skirmishers
-:PROPERTIES:
-:CUSTOM_ID: skirmishers
-:END:
+### Skirmishers
 - Skirmisher striker : burst damage (bullpup)
 
 - Skirmisher fanatic : high single target damage (pistol, ripjack)
 
 - Betos : most powerful skirmisher
 
-** Non-factions
-:PROPERTIES:
-:CUSTOM_ID: non-factions
-:END:
-*** LMG
-:PROPERTIES:
-:CUSTOM_ID: lmg
-:END:
+## Non-factions
+### LMG
 - LMG spe unit : low accuracy, can shoot 3-4 times / turn (Cannon, grenade)
 
-*** CQC
-:PROPERTIES:
-:CUSTOM_ID: cqc
-:END:
+### CQC
 - CQC spe unit : high burst damage (shotgun, heal)
 
-*** Sniper
-:PROPERTIES:
-:CUSTOM_ID: sniper
-:END:
+### Sniper
 - Sniper spe unit : very high single target damage, can one shot almost
   all unit (custom sniper (1 round), pistol)
 
-*** Rocket
-:PROPERTIES:
-:CUSTOM_ID: rocket
-:END:
+### Rocket
 - Rocket spe unit : medium AoE damage (use Iridar's rocket launcher with
   all rocket types)
 
-*** MEC / SHIV
-:PROPERTIES:
-:CUSTOM_ID: mec-shiv
-:END:
+### MEC / SHIV
 - Julian : high survivability (10 or so Julian MEC (use Delerict mec skin))
 
-** Hero units & campain units
-:PROPERTIES:
-:CUSTOM_ID: hero-units-campain-units
-:END:
-*** What are hero units
-:PROPERTIES:
-:CUSTOM_ID: what-are-hero-units
-:END:
+## Hero units & campain units
+### What are hero units
 It's a unit that's either poweful or thematic.
 
 For example, Annete Durand / Special units are thematic units (can only
@@ -103,10 +67,7 @@ after all)
 You can make custom unit and hero unit (would need to make a template
 for the AI / classes array)
 
-*** What are campain units
-:PROPERTIES:
-:CUSTOM_ID: what-are-campain-units
-:END:
+### What are campain units
 Those are only composed of 3 units (or more) :
 
 Vok, Geist and Betos. They are different because there would be only 1

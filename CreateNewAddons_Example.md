@@ -1,12 +1,12 @@
-#+author: TRNEEDANAME
+<!-- author: TRNEEDANAME -->
 
-* How to create an addon
+# How to create an addon
 
-** Steam Page
+## Steam Page
 
 Every addon for Militia Gear, Militia Overhaul and other related mods will be structured the same way (at least, the one I make) for ease of use.
 
-#+BEGIN_SRC BBCode
+```bbcode
 [h1] Militia {Gear} {Overhaul} : MOD NAME addon [/h1]
 
 short description (~2 lines)
@@ -17,11 +17,11 @@ short description (~2 lines)
 Long description
 
 [h3] Authors / Credits [/h3]
-#+END_SRC
+```
 
-** Example for A Better Barracks : TLE
+## Example for A Better Barracks : TLE
 
-#+BEGIN_SRC BBCode
+```bbcode
 [h1] Militia Gear : A Better Barracks : TLE addon [/h1]
 
 Add support for A Better Barracks to Militia Gear (items and stats), this also includes the abilities added to the weapons.
@@ -75,6 +75,6 @@ This addon does not include AI changes nor abilities, for that, please refer to 
 [list]
 [*] [url=https://steamcommunity.com/profiles/76561197986016566/myworkshopfiles/?appid=268500] DerBK[/url] : for making A Better Barracks.
 [/list]
-#+END_SRC
+```
 
-*If you are a mod maker and plan to make your own addons, please try to refer to the template above for ease of use and simplicity.*
+**If you are a mod maker and plan to make your own addons, please try to refer to the template above for ease of use and simplicity.**

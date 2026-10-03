@@ -1,25 +1,16 @@
-* Militia Overhaul.
+# Militia Overhaul.
 
 - The mod's goal is to allow the player more control over the militia as well as making it more varied. It does this is multiples ways:
 
-** 1. The militia no longer rank up (or does it ?)
-:PROPERTIES:
-:CUSTOM_ID: the-militia-no-longer-rank-up-or-does-it
-:END:
+## 1. The militia no longer rank up (or does it ?)
 If you didn't know, the militia has actually 3 tier which all have different weapons and stats. This mod makes it so that gear changes the militia, not tier.
 
-** 2. The militia has variants
-:PROPERTIES:
-:CUSTOM_ID: the-militia-has-variants
-:END:
+## 2. The militia has variants
 The militia now has multiples different types, with strength and weaknesses different for each (more information can be find in the "Militia types" doc).
 
 This makes the militia be a bit more varied, as they will no longer be only riflemen.
 
-** 3. Player's choice
-:PROPERTIES:
-:CUSTOM_ID: players-choice
-:END:
+## 3. Player's choice
 The militia will now have dedicated Breakthroughs that will allow it to get good.
 
 The militia's gear is also a choice, as you will need to research a new tech, as well as send the blueprints to the resistance haven.
@@ -28,10 +19,7 @@ The mod also uses 5 tier (6 with my Broke mod), making it something you have to 
 
 Future addons should allow you to choose the abilities used by the militia (standard militia and "hero" units)
 
-** 4. Abilities
-:PROPERTIES:
-:CUSTOM_ID: abilities
-:END:
+## 4. Abilities
 The militia will have some new abilities, some will gain suppression, some gain better healing and so on.
 
 The Faction's militia will also have GTS perks that will grant new abilities, but these will be limited to 2 tier.
@@ -40,10 +28,7 @@ The militia will also get new abilities based on Force Level.
 
 For more information, refer to "Factions soldier's progression" doc as well as the "GTS Perks" doc and "Breakthroughs and techs".
 
-** 5. Faction's militia
-:PROPERTIES:
-:CUSTOM_ID: factions-militia
-:END:
+## 5. Faction's militia
 The Factions can also be attacked by ADVENT and be present on Haven defense missions.
 
 The unit are replaced with:

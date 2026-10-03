@@ -1,9 +1,6 @@
-* Basis of the mod
+# Basis of the mod
 
-**** How the mod will work for the user
-:PROPERTIES:
-:CUSTOM_ID: how-the-mod-will-work-for-the-user
-:END:
+#### How the mod will work for the user
 - pick militia overhaul
 - Pick a "classes mod"
 
@@ -23,10 +20,7 @@ These will contains :
 Reason : easier to do, as that would allow the user to pick and choose
 which classes's idea they want
 
-** Unit types
-:PROPERTIES:
-:CUSTOM_ID: unit-types
-:END:
+## Unit types
 - Riflemen (assault rifle + grenade)
 
 - Rocket guy (Bullpup + rocket launcher)
@@ -46,17 +40,11 @@ which classes's idea they want
 
 - MEC (MEC gun + micro missiles).
 
-** Progression
-:PROPERTIES:
-:CUSTOM_ID: progression
-:END:
+## Progression
 - Unit do not get stat buff (no more M1-M2-M3 and so on), they get that
   with armours/weapons upgrades and with GTS / Breakthrough. (and abilities in Addons)
 
-*** Abilities
-:PROPERTIES:
-:CUSTOM_ID: abilities
-:END:
+### Abilities
 - The units gain hunker down and some will gain stuff like Suppression via the GTS.
 
 - For the Factions, it will be a GTS perk (1/rank / factions / unit types). For more info, refer to "Factions soldiers".
@@ -65,28 +53,19 @@ which classes's idea they want
 
 - An addon might change that in the future, making it so that they rank up like soldiers.
 
-*** How
-:PROPERTIES:
-:CUSTOM_ID: how
-:END:
+### How
 - Theoretical tech (aka, give blueprints): require modular weapons + resistance comms tech (give you the ability to send the blueprints to the resistance (will cost a lot).
 
-*The 5 tier is now optional in an addon*
+**The 5 tier is now optional in an addon**
 
 - Use 5 weapons tier (6 if using my Broke mod) (from 5TWO)).
 
 - Use 3 armours tier (4 if using my Broke mod) (maybe light/heavy armor as well (wraith + exo and stuff)).
 
-** Unit stat
-:PROPERTIES:
-:CUSTOM_ID: unit-stat
-:END:
+## Unit stat
 For more information, refer to "Militia Stats" doc.
 
-** Maybe
-:PROPERTIES:
-:CUSTOM_ID: maybe
-:END:
+## Maybe
 SHIV or MEC unit (if SHIV mod is installed, MEC could be with a bool or
 smth).
 

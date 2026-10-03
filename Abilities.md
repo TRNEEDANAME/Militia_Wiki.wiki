@@ -1,13 +1,13 @@
-#+title: Abilities
+# Abilities
 
 Each units can roll a number of both positive and negative abilities.
 They first roll 50% chance to get a negative perk, decreased to 25% and then 10% with GTS unlocks.
 Each negative perks has a list of positive perks they disable.
 After the negative rolls (50% -> 25% -> 25% or 10%), the positives are rolled (50% -> 25% or 35% -> 10% or 25% with GTS unlocks), then a roll for a special ability is made (5%)
 
-** Units abilities
+## Units abilities
 
-*Each units get a "class" ability, the tier changes based on GTS unlocks.*
+**Each units get a "class" ability, the tier changes based on GTS unlocks.**
 
 - Spotter I : +2 vision, +5 aim.
   Spotter II : +4 vision, +10 aim.
@@ -31,7 +31,7 @@ After the negative rolls (50% -> 25% -> 25% or 10%), the positives are rolled (5
 - Red Shirt : -15 aim, can shoot twice per turn, has +2 ammo.
 
 - Overwatcher I : +10 aim when in overwatch, attacked unit has defense reduced by 20%.
-- Overwatcher II : +20 aim, defense reduced by 30%, gain =ever vigilant=.
+- Overwatcher II : +20 aim, defense reduced by 30%, gain `ever vigilant`.
 
 - Support I : +1 of each grenades, the radius is increased by +1.
 - Support II : +2 grenades, radius +2, range +2.
@@ -45,7 +45,7 @@ After the negative rolls (50% -> 25% -> 25% or 10%), the positives are rolled (5
 
 - Robot : Has common robot immunities (gas, fire, flash, mental attacks...), can reboot after being down to 1HP.
 
-- First Responder I : Gain =Shadownstep= and has 2 medkits each with 2 charges healing for 4HP each.
+- First Responder I : Gain `Shadownstep` and has 2 medkits each with 2 charges healing for 4HP each.
 - First Responder II : Has 2 medkits with 4 charges each, heal for 7HP, grant 10 defense and 1 armour for 2 turns.
 
 - Soldier Medic I : Has an unlimited medic spray, heal 2HP and remove fire / poison / bleeding.
@@ -68,11 +68,11 @@ After the negative rolls (50% -> 25% -> 25% or 10%), the positives are rolled (5
 - Helper I : Can send the GREMLIN to protect an ally for 2 turn, granting it 10 defense, can also reload for free once.
 - Helper II : Protect for 3 turns, grant 15 defense and 2 armour, reload gun for free twice.
 
-** Normal abilities
+## Normal abilities
 
 These abilities give small boost to the units
 
-*** Positive abilities
+### Positive abilities
 - Prior fighting knowledge : +5 to aim, defense and +1 to health, +10 to will.
 - Extra padding : +1 to armour, reduce explosive damage by 30%.
 - Came prepared : has one flash grenade.
@@ -87,7 +87,7 @@ These abilities give small boost to the units
 - Good shot : +10 aim.
 - Tough : +2 HP, +5 defense.
 
-*** Negative abilities
+### Negative abilities
 - Poor shot : -10 aim.
 - Unfit : -2 mobility.
 - Scarred : -20 will, each shot missed against the unit have a chance to make it panic.
@@ -99,8 +99,8 @@ These abilities give small boost to the units
 - Compulsive reload : 50% chance to reload.
 - Easily scared : has a change to panic after being shot at.
 - Bad prep : no utilities.
-  
-**** Disabled perks
+
+#### Disabled perks
 - Poor shot : Good shot
 - Unfit : Runner
 - Scarred : Prior Fighting knowledge;
@@ -111,7 +111,7 @@ These abilities give small boost to the units
 - Brittle : Extra padding; Not dying yet; Tough
 - Compulsive reload : Prior fighting knowledge; Lucky
 
-** Special abilities
+## Special abilities
 
 These abilities give greater boosts, only one of these can be granted to a special unit
 
@@ -126,6 +126,6 @@ These abilities give greater boosts, only one of these can be granted to a speci
 - Marksman : +25 aim.
 - Very tough : +5 HP.
 
-** Hero abilities
+## Hero abilities
 
 These abilities are given to "Hero" units

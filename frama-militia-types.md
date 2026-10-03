@@ -1,61 +1,37 @@
 - Militia Stats ## Unit types
 
-*** Non-Factions
-:PROPERTIES:
-:CUSTOM_ID: non-factions
-:END:
+### Non-Factions
 more information in "Basis of the mod"
 
 - SHIV (SHIV minigun).
 
 - MEC (MEC gun + micro missiles).
 
-*** Factions
-:PROPERTIES:
-:CUSTOM_ID: factions
-:END:
-**** Templar militia
-:PROPERTIES:
-:CUSTOM_ID: templar-militia
-:END:
+### Factions
+#### Templar militia
 - Crusader
 
 - Psi Ops
 
 - Liquidator
 
-**** Skirmisher militia
-:PROPERTIES:
-:CUSTOM_ID: skirmisher-militia
-:END:
+#### Skirmisher militia
 - Tactician
 
 - Grenadier
 
 - Specialist
 
-**** Reaper militia
-:PROPERTIES:
-:CUSTOM_ID: reaper-militia
-:END:
+#### Reaper militia
 - Scout
 
 - Marksman
 
 - Killer
 
-** Stats
-:PROPERTIES:
-:CUSTOM_ID: stats
-:END:
-*** Standard militia
-:PROPERTIES:
-:CUSTOM_ID: standard-militia
-:END:
-**** Riflemen
-:PROPERTIES:
-:CUSTOM_ID: riflemen
-:END:
+## Stats
+### Standard militia
+#### Riflemen
 Health = 4
 
 Defense = 15
@@ -68,10 +44,7 @@ Armor = 0
 
 Mobility = 14
 
-**** Rocket
-:PROPERTIES:
-:CUSTOM_ID: rocket
-:END:
+#### Rocket
 Health = 6
 
 Defense = 10
@@ -84,10 +57,7 @@ Armor = 1
 
 Mobility = 13
 
-**** Tank
-:PROPERTIES:
-:CUSTOM_ID: tank
-:END:
+#### Tank
 Health = 8
 
 Defense = 35
@@ -100,10 +70,7 @@ Armor = 2
 
 Mobility = 12
 
-**** CQC
-:PROPERTIES:
-:CUSTOM_ID: cqc
-:END:
+#### CQC
 Health = 6
 
 Defense = 10
@@ -116,10 +83,7 @@ Armor = 0
 
 Mobility = 15
 
-**** Sniper
-:PROPERTIES:
-:CUSTOM_ID: sniper
-:END:
+#### Sniper
 Health = 3
 
 Defense = 5
@@ -132,10 +96,7 @@ Armor = 0
 
 Mobility = 14
 
-**** LMG
-:PROPERTIES:
-:CUSTOM_ID: lmg
-:END:
+#### LMG
 Health = 7
 
 Defense = 10
@@ -148,10 +109,7 @@ Armor = 0
 
 Mobility = 13
 
-**** Healer
-:PROPERTIES:
-:CUSTOM_ID: healer
-:END:
+#### Healer
 Health = 4
 
 Defense = 10
@@ -164,10 +122,7 @@ Armor = 0
 
 Mobility = 15
 
-**** SHIV
-:PROPERTIES:
-:CUSTOM_ID: shiv
-:END:
+#### SHIV
 Health = 12
 
 Defense = 0
@@ -180,10 +135,7 @@ Armor = 3
 
 Mobility = 14
 
-**** MEC
-:PROPERTIES:
-:CUSTOM_ID: mec
-:END:
+#### MEC
 Health = 10
 
 Defense = 10
@@ -196,18 +148,9 @@ Armor = 2
 
 Mobility = 14
 
-*** Factions
-:PROPERTIES:
-:CUSTOM_ID: factions-1
-:END:
-*** Templars
-:PROPERTIES:
-:CUSTOM_ID: templars
-:END:
-**** Crusader
-:PROPERTIES:
-:CUSTOM_ID: crusader
-:END:
+### Factions
+### Templars
+#### Crusader
 Health = 6
 
 Defense = 15
@@ -220,10 +163,7 @@ Armor = 0
 
 Mobility = 15
 
-**** Psi Ops
-:PROPERTIES:
-:CUSTOM_ID: psi-ops
-:END:
+#### Psi Ops
 Health = 5
 
 Defense = 10
@@ -238,10 +178,7 @@ Mobility = 14
 
 Psi Offense : 70
 
-**** Liquidator
-:PROPERTIES:
-:CUSTOM_ID: liquidator
-:END:
+#### Liquidator
 Health = 8
 
 Defense = 15
@@ -254,14 +191,8 @@ Armor = 0
 
 Mobility = 14
 
-*** Skirmishers
-:PROPERTIES:
-:CUSTOM_ID: skirmishers
-:END:
-**** Tactician
-:PROPERTIES:
-:CUSTOM_ID: tactician
-:END:
+### Skirmishers
+#### Tactician
 Health = 6
 
 Defense = 15
@@ -274,10 +205,7 @@ Armor = 1
 
 Mobility = 14
 
-**** Grenadier
-:PROPERTIES:
-:CUSTOM_ID: grenadier
-:END:
+#### Grenadier
 Health = 7
 
 Defense = 5
@@ -290,10 +218,7 @@ Armor = 2
 
 Mobility = 13
 
-**** Specialist
-:PROPERTIES:
-:CUSTOM_ID: specialist
-:END:
+#### Specialist
 Health = 5
 
 Defense = 5
@@ -306,14 +231,8 @@ Armor = 1
 
 Mobility = 14
 
-*** Reapers
-:PROPERTIES:
-:CUSTOM_ID: reapers
-:END:
-**** Scout
-:PROPERTIES:
-:CUSTOM_ID: scout
-:END:
+### Reapers
+#### Scout
 Health = 5
 
 Defense = 10
@@ -326,10 +245,7 @@ Armor = 0
 
 Mobility = 16
 
-**** Marksman
-:PROPERTIES:
-:CUSTOM_ID: marksman
-:END:
+#### Marksman
 Health = 2
 
 Defense = 0
@@ -342,10 +258,7 @@ Armor = 0
 
 Mobility = 13
 
-**** Killer
-:PROPERTIES:
-:CUSTOM_ID: killer
-:END:
+#### Killer
 Health = 6
 
 Defense = 10

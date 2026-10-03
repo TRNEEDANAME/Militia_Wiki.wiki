@@ -1,18 +1,12 @@
-* Mod's integration
+# Mod's integration
 
-** Clarification
-+Militia Overhaul requires all the other Militia mods to form a cohesive and balanced experience. Do not attempt to play this mod without all of the requirements. => will be on the Steam page.+
+## Clarification
+~~Militia Overhaul requires all the other Militia mods to form a cohesive and balanced experience. Do not attempt to play this mod without all of the requirements. => will be on the Steam page.~~
 
 Changed this to a LW2 style, eg. Mods are integrated with some tweaks and are therefore incompatible.
 
-** Own mods
-:PROPERTIES:
-:CUSTOM_ID: own-mods
-:END:
-*** Militia Breakthroughs
-:PROPERTIES:
-:CUSTOM_ID: militia-breakthroughs
-:END:
+## Own mods
+### Militia Breakthroughs
 The Militia will get new Breakthroughs :
 
 - Ammo reserves : add +1, +2, +3 (and another stuff for tier 3) ammo
@@ -34,10 +28,7 @@ The Militia will get new Breakthroughs :
 
 - MEC Chassis : Add +3 HP, +1 mobility but reduce dodge by 10
 
-*** Militia Accesories
-:PROPERTIES:
-:CUSTOM_ID: militia-accesories
-:END:
+### Militia Accesories
 - Goggles (or headset) (give sight range + boost scan passive)
 
 - Scan (battle scanner for 8 tiles, give aim bonus)
@@ -56,28 +47,16 @@ The Militia will get new Breakthroughs :
 
 - Flare : send militia units
 
-*** Militia Changes
-:PROPERTIES:
-:CUSTOM_ID: militia-changes
-:END:
+### Militia Changes
 This will be integrated (removing the tier system)
 
-** Other mods
-:PROPERTIES:
-:CUSTOM_ID: other-mods
-:END:
-*** Officers from LordAbizi
-:PROPERTIES:
-:CUSTOM_ID: officers-from-lordabizi
-:END:
+## Other mods
+### Officers from LordAbizi
 - Officer could buff the militia (passive upon becoming an officer)
 
 - Some stuff
 
-** Possible Incompatibility
-:PROPERTIES:
-:CUSTOM_ID: possible-incompatibility
-:END:
+## Possible Incompatibility
 - CI : none to be expected
 
 - LWOTC : hard incompatibility, LWOTC changes too much things

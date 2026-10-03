@@ -1,41 +1,26 @@
-* Breakthroughs and Techs progression
+# Breakthroughs and Techs progression
 
 For more information, refer to "Design philosophies" doc.
 
-** Breakthroughs
-:PROPERTIES:
-:CUSTOM_ID: breakthroughs
-:END:
+## Breakthroughs
 For more information, refer to "Mod's integration" doc.
 
 - This will expand upon my "militia Breakthroughs" mod by adding more
   breaktrough.
 
-** Techs
-:PROPERTIES:
-:CUSTOM_ID: techs
-:END:
-*** Basics
-:PROPERTIES:
-:CUSTOM_ID: basics
-:END:
+## Techs
+### Basics
 - Blueprints: require modular weapons + resistance comms tech (give you
   the ability to send the blueprints to the resistance) (will cost a
   lot), the mod start
 
-*** Armours
-:PROPERTIES:
-:CUSTOM_ID: armours
-:END:
+### Armours
 - Plated / Powered blueprints
 
 - Some unit will have additional armours blueprints for them (eg. sniper
   get spider / Wraith suit, grenadier / liquidator get EXO / WAR suit)
 
-*** Weapons
-:PROPERTIES:
-:CUSTOM_ID: weapons
-:END:
+### Weapons
 - Mag / Laser / Coil / Beam weapons tier blueprints (will also works
   with only 3 tier, the stat will be set accordingly))
 
@@ -44,18 +29,12 @@ For more information, refer to "Mod's integration" doc.
 - For factions weapons, it will be either 3 or 5 tier (depending on
   weapons)
 
-**** MEC
-:PROPERTIES:
-:CUSTOM_ID: mec
-:END:
+#### MEC
 - Environment damage : add env damage
 
 - Armor upgrade : add 2 armor
 
-*** Miscellaneous
-:PROPERTIES:
-:CUSTOM_ID: miscellaneous
-:END:
+### Miscellaneous
 - The different PCS (refered in Factions soldiers's doc will be obtained
   via a tech)
 
@@ -63,10 +42,7 @@ For more information, refer to "Mod's integration" doc.
   (minor abilities) while the more powerfull one will be locked behind a
   GTS upgrades
 
-*** Others
-:PROPERTIES:
-:CUSTOM_ID: others
-:END:
+### Others
 - After MEC autopsy, you will be able to create militia's MEC, they will
   have their own set of techs and breaktrough.
 
